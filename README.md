@@ -7,23 +7,25 @@
 
 Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
 
-Artificial intelligence can support educators in designing engaging, adaptive, and inclusive learning experiences. This tutorial introduces how to use **Microsoft Copilot** and **Azure AI Studio** to prototype lesson plans and modules that integrate AI responsibly.  
+Artificial intelligence can support educators in designing engaging, adaptive, and inclusive learning experiences. This tutorial introduces how to use **Microsoft Copilot** and **Microsoft Foundry** to prototype lesson plans and modules that integrate AI responsibly.  
 Rather than replacing instructional design, AI can assist in aligning learning outcomes, generating formative activities, and suggesting reflection prompts that encourage critical thinking.  
 By the end of this tutorial, you’ll know how to co-design AI-enhanced learning experiences that remain human-centered, measurable, and pedagogically sound.
 
 ## What You’ll Learn
 - Prototype AI-assisted learning activities using **Microsoft Copilot**.  
-- Use **Azure AI Studio** to test and refine AI-generated lesson components.  
+- Use **Microsoft Foundry** to test and refine AI-generated lesson components.  
 - Align AI-generated content with measurable learning outcomes.  
 - Integrate responsible AI reflection within instructional design workflows.  
 - Document design decisions and ethical considerations in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).
 
 ## Tools You’ll Use
 - **Microsoft Copilot for Word and Teams** – to generate, refine, and document lesson ideas collaboratively.  
-- **Azure AI Studio (Sandbox)** – to experiment safely with prompts and evaluate generated educational content.  
+- **Microsoft Foundry** (formerly Azure AI Studio) – to test prompts and evaluate generated educational content.  
 
 ## Prerequisites
-- A Microsoft account with access to **Copilot for Microsoft 365** and **Azure AI Studio (sandbox mode)**.  
+- A Microsoft account with access to **Copilot**.  
+- An Azure subscription for **Microsoft Foundry**. Azure bills you for the models you use, so check the price before you start.  
+- **If you don’t see Copilot in Word:** it depends on your Microsoft 365 license. You can paste your text or table into [Copilot Chat](https://copilot.cloud.microsoft) and use the same prompts.  
 - A course topic or lesson idea ready for development.  
 - Familiarity with basic instructional design principles (learning outcomes, assessment, reflection).  
 
@@ -42,7 +44,7 @@ By the end of this tutorial, you’ll know how to co-design AI-enhanced learning
 **Validate:** The outline lists clear steps and expected learner actions for each phase.
 
 ### Step 3 – Prototype AI-Assisted Learning Activities  
-**What:** In **Azure AI Studio**, open the **Prompt Flow** tool and enter:  
+**What:** Sign in at [ai.azure.com](https://ai.azure.com) and create a project. Go to **Build → Catalog → Model Catalog**, choose a chat model, and select **Deploy → Default settings**. The playground opens when the model is ready. Enter:  
 > “Design a short activity where students use AI to practice [skill or concept], ensuring ethical and transparent use.”  
 **Why:** This encourages the creation of responsible AI-driven learning tasks.  
 **Validate:** The activity includes clear instructions, context, and responsible use guidelines.
@@ -57,8 +59,8 @@ By the end of this tutorial, you’ll know how to co-design AI-enhanced learning
 **Why:** Assessments validate learning progress and reinforce measurable outcomes.  
 **Validate:** Questions test comprehension and application rather than recall alone.
 
-### Step 6 – Test Activity Prompts in Azure AI Studio  
-**What:** Copy any AI-related prompts from your activity into **Azure AI Studio’s Playground** to test results.  
+### Step 6 – Test Activity Prompts in Microsoft Foundry  
+**What:** Copy any AI-related prompts from your activity into the **Foundry playground** to test results.  
 **Why:** Testing ensures AI responses remain appropriate, accurate, and relevant to your learning context.  
 **Validate:** Outputs align with your intended learning outcomes and maintain academic integrity.
 
@@ -89,7 +91,7 @@ By the end of this tutorial, you’ll know how to co-design AI-enhanced learning
 ## Validate & Troubleshoot
 - **Outcomes not measurable?** Rephrase using Bloom’s Taxonomy verbs (e.g., “analyze,” “design,” “evaluate”).  
 - **Copilot content too generic?** Add more context to prompts about audience and learning environment.  
-- **Azure AI output inappropriate?** Adjust temperature settings or specify academic tone.  
+- **Foundry output inappropriate?** Add instructions about tone and audience to your prompt.  
 - **Accessibility gaps?** Use Microsoft’s Accessibility Checker to verify compliance.  
 
 ## Deliverable Checklist
