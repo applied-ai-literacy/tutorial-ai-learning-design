@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Artificial intelligence can support educators in designing engaging, adaptive, and inclusive learning experiences. This tutorial introduces how to use **Microsoft Copilot** and **Azure AI Studio** to prototype lesson plans and modules that integrate AI responsibly.  
 Rather than replacing instructional design, AI can assist in aligning learning outcomes, generating formative activities, and suggesting reflection prompts that encourage critical thinking.  
 By the end of this tutorial, you’ll know how to co-design AI-enhanced learning experiences that remain human-centered, measurable, and pedagogically sound.
@@ -96,5 +98,4 @@ By the end of this tutorial, you’ll know how to co-design AI-enhanced learning
 - [ ] Added formative assessment and learner reflection prompts.  
 - [ ] Documented design process and responsible AI reflections in `/deliverables/REFLECTION.md`.  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
