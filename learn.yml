@@ -1,0 +1,20 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: AI-Enhanced Learning Design
+description: Plan a lesson with AI as an assistant, not a replacement for good teaching. You set learning
+  outcomes, draft activities and assessments, and check them for inclusion and accessibility.
+topics:
+  - ai-practice
+tools:
+  - Microsoft Copilot
+  - Microsoft Foundry
+difficulty: Advanced
+duration: About 2 hours
+needs: A Microsoft account with access to Copilot, and a lesson idea. An Azure subscription is needed for
+  Microsoft Foundry, and using a model may cost money.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
