@@ -14,7 +14,7 @@ By the end of this tutorial, you’ll know how to co-design AI-enhanced learning
 - Use **Azure AI Studio** to test and refine AI-generated lesson components.  
 - Align AI-generated content with measurable learning outcomes.  
 - Integrate responsible AI reflection within instructional design workflows.  
-- Document design decisions and ethical considerations in `/deliverables/REFLECTION.md`.
+- Document design decisions and ethical considerations in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).
 
 ## Tools You’ll Use
 - **Microsoft Copilot for Word and Teams** – to generate, refine, and document lesson ideas collaboratively.  
@@ -91,10 +91,10 @@ By the end of this tutorial, you’ll know how to co-design AI-enhanced learning
 - **Accessibility gaps?** Use Microsoft’s Accessibility Checker to verify compliance.  
 
 ## Deliverable Checklist
-- [x] Defined measurable learning outcomes.  
-- [x] Generated and refined AI-assisted learning activities.  
-- [x] Added formative assessment and learner reflection prompts.  
-- [x] Documented design process and responsible AI reflections in `/deliverables/REFLECTION.md`.  
+- [ ] Defined measurable learning outcomes.  
+- [ ] Generated and refined AI-assisted learning activities.  
+- [ ] Added formative assessment and learner reflection prompts.  
+- [ ] Documented design process and responsible AI reflections in `/deliverables/REFLECTION.md`.  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
